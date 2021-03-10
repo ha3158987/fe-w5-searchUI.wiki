@@ -2,11 +2,11 @@
 
 ## Frontend 
 - [x] 이전 쇼핑하우(레포명: fe-w3-shopping) 페이지 로컬에 복사해오기(가장 최근 상태로)
-- [ ] 비동기로 롤링되어 보여지는 검색어 순위 노출기능 구현하기<br>
-      - [x] response.json 파일로 키워드 10개 fetch해오기<br>
-      - [x] ol 컨테이너와 child li 10개 만들기<br>
-      - [x] ol 컨테이너에 translateY로 슬라이드 효과 만들기. SearchUI에서 addInterval 상속받아서 쓰기.<br>
-      - [x] 가장 위 item을 가장 하단으로 추가한다.<br>
+- [x] 비동기로 롤링되어 보여지는 검색어 순위 노출기능 구현하기<br>
+      - [✓] response.json 파일로 키워드 10개 fetch해오기<br>
+      - [✓] ol 컨테이너와 child li 10개 만들기<br>
+      - [✓] ol 컨테이너에 translateY로 슬라이드 효과 만들기. SearchUI에서 addInterval 상속받아서 쓰기.<br>
+      - [✓] 가장 위 item을 가장 하단으로 추가한다.<br>
       - [ ] 검색창 focus 이벤트가 발생하면 멈추기
 - [ ] 검색창 focus 이벤트 발생 시 인기쇼핑키워드 드롭다운 구현하기 <br>
       - 드롭다운 UI 만들기<br>
